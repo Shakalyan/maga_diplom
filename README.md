@@ -1,0 +1,1 @@
+# maga_diplom
